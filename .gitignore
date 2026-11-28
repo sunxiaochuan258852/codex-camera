@@ -1,0 +1,10 @@
+/work/
+/app/*camera-position.txt
+*.png
+.env
+.env.*
+*.pdb
+*.log
+*.sqlite
+*.sqlite-*
+*.jsonl
